@@ -1,5 +1,16 @@
 代码分支：[feature-lesson2](https://github.com/a252937166/lesson/tree/feature-lesson2)
 
+# 初始化数据库
+
+项目中使用的是`mysql`数据库，如果本地还没有`mysql`的话，我个人建议可以使用docker方式安装：
+```dockerfile
+docker pull mysql
+docker run --name mysql -v G:/docker/mysql:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=123456 -d mysql
+```
+两句话搞定，而且不用担心破坏本机系统环境，十分方便。
+
+建表相关`sql`，已放至`resources\sql`中，直接执行即可。
+
 # 相关maven依赖
 
 `dependences`中需要加入如下依赖
