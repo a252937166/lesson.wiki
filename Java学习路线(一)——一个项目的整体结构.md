@@ -1,3 +1,5 @@
+代码分支：feature-lesson1
+
 # spring-boot
 
 概念之类的我就不介绍了，简单说说我的使用感受吧。可以用两个字来概括它——简单。
@@ -11,7 +13,7 @@
 
 # maven项目的搭建
 
-`maven`是`Apache`下的一个纯`Java` 开发的开源项目，是现在构建和管理`Java`项目的不二之选。他的核心是`pom.xml`文件。有两个地方需要特别注意其中`<artifactId>lession</artifactId>`代表的是项目名，`<dependencies>...</dependencies>`中是本项目依赖的其他项目的`jar`包。
+`maven`是`Apache`下的一个纯`Java` 开发的开源项目，是现在构建和管理`Java`项目的不二之选。他的核心是`pom.xml`文件。有两个地方需要特别注意其中`<artifactId>lesson</artifactId>`代表的是项目名，`<dependencies>...</dependencies>`中是本项目依赖的其他项目的`jar`包。
 
 我在项目中使用了`lombok`插件，建议在idea的plugin中安装`lombok`对应插件，不然可能会提示错误，但是不影响代码正常运行。
 
