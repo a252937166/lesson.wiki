@@ -7,3 +7,5 @@
 [Java学习路线(三)——Mysql的事务](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E4%B8%89)%E2%80%94%E2%80%94Mysql%E7%9A%84%E4%BA%8B%E5%8A%A1)
 
 [Java学习路线(四)——spring中的的事务](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%9B%9B)%E2%80%94%E2%80%94spring%E4%B8%AD%E7%9A%84%E7%9A%84%E4%BA%8B%E5%8A%A1)
+
+[Java学习路线(五)——mybatis的常用标签](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E4%BA%94)%E2%80%94%E2%80%94mybatis%E7%9A%84%E5%B8%B8%E7%94%A8%E6%A0%87%E7%AD%BE)
