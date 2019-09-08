@@ -1,4 +1,5 @@
-# mybatis-plus
+代码分支：[feature-lesson6](https://github.com/a252937166/lesson/tree/feature-lesson6)
+
 
 mybatis-plus是国内人气非常高的开源项目，功能相当丰富，除了实现了通用的CRUD接口外，还提供了各种条件构造器，比如eq、between、like、in等等，还有分页插件。
 不过呢，随着这个项目越做越大，给我的感觉是太过臃肿了，我能用到的可能连十分之一的功能都不到，所以在熟悉`mybatis`之后，反而放弃使用了，一是因为自己写sql放心一点，包括需要使用强制索引的时候。二是我也不是很清楚，这个框架中，包装sql的过程和效率，以免对项目有不确定的性能损耗。
