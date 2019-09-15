@@ -13,3 +13,5 @@
 [Java学习路线(六)——mybatis的常用插件](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%85%AD)%E2%80%94%E2%80%94mybatis%E7%9A%84%E5%B8%B8%E7%94%A8%E6%8F%92%E4%BB%B6)
 
 [Java学习路线(7)——切面的使用](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(7)%E2%80%94%E2%80%94%E5%88%87%E9%9D%A2%E7%9A%84%E4%BD%BF%E7%94%A8)
+
+[Java学习路线(8)——参数校验和全局异常](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(8)%E2%80%94%E2%80%94%E5%8F%82%E6%95%B0%E6%A0%A1%E9%AA%8C%E5%92%8C%E5%85%A8%E5%B1%80%E5%BC%82%E5%B8%B8)
