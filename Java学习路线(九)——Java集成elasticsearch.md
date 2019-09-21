@@ -37,19 +37,19 @@ docker pull elasticsearch:5.6-alpine
 docker run -d --name elasticsearch -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" elasticsearch:5.6-alpine
 ```
 访问`http://127.0.0.1:9200/`，出现
-```json
+```
 {
-name: "ZiCAwjG",
-cluster_name: "elasticsearch",
-cluster_uuid: "xnnZZPSLSViobeTCwJ4Fvg",
-version: {
-number: "5.6.16",
-build_hash: "3a740d1",
-build_date: "2019-03-13T15:33:36.565Z",
-build_snapshot: false,
-lucene_version: "6.6.1",
-},
-tagline: "You Know, for Search",
+ name: "ZiCAwjG",
+ cluster_name: "elasticsearch",
+ cluster_uuid: "xnnZZPSLSViobeTCwJ4Fvg",
+ version: {
+  number: "5.6.16",
+  build_hash: "3a740d1",
+  build_date: "2019-03-13T15:33:36.565Z",
+  build_snapshot: false,
+  lucene_version: "6.6.1",
+ },
+ tagline: "You Know, for Search",
 }
 ```
 说明启动成功。
