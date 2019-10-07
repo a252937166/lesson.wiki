@@ -17,3 +17,5 @@
 [Java学习路线(八)——参数校验和全局异常](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%85%AB)%E2%80%94%E2%80%94%E5%8F%82%E6%95%B0%E6%A0%A1%E9%AA%8C%E5%92%8C%E5%85%A8%E5%B1%80%E5%BC%82%E5%B8%B8)
 
 [Java学习路线(九)——Java集成elasticsearch](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E4%B9%9D)%E2%80%94%E2%80%94Java%E9%9B%86%E6%88%90elasticsearch)
+
+[Java学习路线(十)——反射和自定义注解](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%8D%81)%E2%80%94%E2%80%94%E5%8F%8D%E5%B0%84%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B3%A8%E8%A7%A3)
