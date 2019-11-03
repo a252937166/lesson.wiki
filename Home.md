@@ -21,3 +21,5 @@
 [Java学习路线(十)——反射和自定义注解](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%8D%81)%E2%80%94%E2%80%94%E5%8F%8D%E5%B0%84%E5%92%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B3%A8%E8%A7%A3)
 
 [Java学习路线(十一)——java中的Filter](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%8D%81%E4%B8%80)%E2%80%94%E2%80%94java%E4%B8%AD%E7%9A%84Filter)
+
+[Java学习路线(十二)——java中的缓存](https://github.com/a252937166/lesson/wiki/Java%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF(%E5%8D%81%E4%BA%8C)%E2%80%94%E2%80%94java%E4%B8%AD%E7%9A%84%E7%BC%93%E5%AD%98)
