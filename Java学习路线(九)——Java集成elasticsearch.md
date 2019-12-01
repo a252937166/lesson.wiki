@@ -273,6 +273,10 @@ spring.data.elasticsearch.cluster-nodes=127.0.0.1:9300
 ```
 注意这里必须使用`9300`，`9300`作为Tcp协议，jar之间就是通过tcp协议通讯。
 
+## 和redis的冲突
+
+如果同时使用redis和es，需要在启动类中加入`System.setProperty("es.set.netty.runtime.available.processors","false");`，以免netty重复初始化启动线程数。
+
 ## CURD
 
 请参照`com.example.demo.t.ArticleRepositoryTest`。
